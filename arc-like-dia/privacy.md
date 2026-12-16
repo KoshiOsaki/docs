@@ -31,4 +31,6 @@ Arc-like for Dia（Chrome 拡張機能。以下「本拡張機能」）のプラ
 
 ## 5. お問い合わせ
 
-https://github.com/KoshiOsaki/docs/issues
+本ポリシーに関するお問い合わせは、以下のメールアドレスまでご連絡ください。
+
+osaki36dg@gmail.com
